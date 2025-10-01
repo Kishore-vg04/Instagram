@@ -1,0 +1,245 @@
+{
+"posts": [
+  {
+    "id": 1,
+    "user": {
+      "id": 101,
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "caption": "Enjoying the sunset 🌅",
+    "image": "https://picsum.photos/id/1016/600/400",
+    "likes": 120,
+    "comments": [
+      { "id": 201, "user": "emma_wat", "comment": "So beautiful!" },
+      { "id": 202, "user": "alex123", "comment": "Wow! Great shot 🔥" }
+    ],
+    "timestamp": "2025-09-20T14:30:00Z"
+  },
+  {
+    "id": 2,
+    "user": {
+      "id": 102,
+      "username": "sarah_lee",
+      "profilePic": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    "caption": "Coffee and coding ☕💻",
+    "image": "https://picsum.photos/id/1060/600/400",
+    "likes": 87,
+    "comments": [
+      { "id": 203, "user": "dev_jay", "comment": "That’s the perfect combo 🔥" }
+    ],
+    "timestamp": "2025-09-19T10:15:00Z"
+  },
+  {
+    "id": 3,
+    "user": {
+      "id": 103,
+      "username": "travel_guru",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    "caption": "Exploring the mountains 🏔️",
+    "image": "https://picsum.photos/id/1042/600/400",
+    "likes": 230,
+    "comments": [
+      { "id": 204, "user": "anna99", "comment": "Take me with you 😍" },
+      { "id": 205, "user": "mike_trav", "comment": "Epic view bro!" }
+    ],
+    "timestamp": "2025-09-18T07:45:00Z"
+  },
+  {
+    "id": 4,
+    "user": {
+      "id": 104,
+      "username": "foodie_life",
+      "profilePic": "https://randomuser.me/api/portraits/women/68.jpg"
+    },
+    "caption": "Pasta night 🍝✨",
+    "image": "https://picsum.photos/id/1080/600/400",
+    "likes": 310,
+    "comments": [
+      { "id": 206, "user": "chef_tony", "comment": "Looks delicious!" },
+      { "id": 207, "user": "anna99", "comment": "Save me a plate 🤤" }
+    ],
+    "timestamp": "2025-09-17T20:10:00Z"
+  },
+  {
+    "id": 5,
+    "user": {
+      "id": 105,
+      "username": "fit_and_strong",
+      "profilePic": "https://randomuser.me/api/portraits/men/77.jpg"
+    },
+    "caption": "Leg day done ✅ #NoPainNoGain",
+    "image": "https://picsum.photos/id/1027/600/400",
+    "likes": 154,
+    "comments": [
+      { "id": 208, "user": "markus", "comment": "Beast mode 🔥" }
+    ],
+    "timestamp": "2025-09-16T08:20:00Z"
+  },
+  {
+    "id": 6,
+    "user": {
+      "id": 106,
+      "username": "petlover",
+      "profilePic": "https://randomuser.me/api/portraits/women/12.jpg"
+    },
+    "caption": "Meet Bella 🐶❤️",
+    "image": "https://picsum.photos/id/237/600/400",
+    "likes": 500,
+    "comments": [
+      { "id": 209, "user": "sarah_lee", "comment": "Cutest pup ever 😍" },
+      { "id": 210, "user": "john_doe", "comment": "I want a dog now 🐾" }
+    ],
+    "timestamp": "2025-09-15T15:00:00Z"
+  },
+  {
+    "id": 7,
+    "user": {
+      "id": 107,
+      "username": "nature_freak",
+      "profilePic": "https://randomuser.me/api/portraits/men/90.jpg"
+    },
+    "caption": "Calm lake mornings 🌊☀️",
+    "image": "https://picsum.photos/id/1025/600/400",
+    "likes": 189,
+    "comments": [
+      { "id": 211, "user": "emma_wat", "comment": "So peaceful 🧘" }
+    ],
+    "timestamp": "2025-09-14T06:50:00Z"
+  },
+  {
+    "id": 8,
+    "user": {
+      "id": 108,
+      "username": "tech_guy",
+      "profilePic": "https://randomuser.me/api/portraits/men/50.jpg"
+    },
+    "caption": "New setup 😎💻",
+    "image": "https://picsum.photos/id/180/600/400",
+    "likes": 222,
+    "comments": [
+      { "id": 212, "user": "alex123", "comment": "That monitor 🔥" },
+      { "id": 213, "user": "sarah_lee", "comment": "Productivity goals!" }
+    ],
+    "timestamp": "2025-09-13T12:30:00Z"
+  }
+],
+"profile":{
+      "id": 101,
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+"suggestions":[
+  {
+      "id": 102,
+      "username": "sarah_lee",
+      "profilePic": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      "id": 103,
+      "username": "travel_guru",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "id": 104,
+      "username": "foodie_life",
+      "profilePic": "https://randomuser.me/api/portraits/women/68.jpg"
+    },
+    {
+      "id": 105,
+      "username": "fit_and_strong",
+      "profilePic": "https://randomuser.me/api/portraits/men/77.jpg"
+    },
+    {
+      "id": 106,
+      "username": "petlover",
+      "profilePic": "https://randomuser.me/api/portraits/women/12.jpg"
+    },
+    {
+      "id": 107,
+      "username": "nature_freak",
+      "profilePic": "https://randomuser.me/api/portraits/men/90.jpg"
+    },
+     {
+      "id": 108,
+      "username": "tech_guy",
+      "profilePic": "https://randomuser.me/api/portraits/men/50.jpg"
+    }
+],
+"story": [
+  {
+    "id": 1,
+    "user": {
+      "id": 101,
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "image": "/src/assets/images (1).jpg"
+  },
+  {
+    "id": 2,
+    "user": {
+      "id": 102,
+      "username": "sarah_lee",
+      "profilePic": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    "image": "/src/assets/images (2).jpg"
+  },
+  {
+    "id": 3,
+    "user": {
+      "id": 103,
+      "username": "travel_guru",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    "image": "/src/assets/images.jpg"
+  },
+  {
+    "id": 4,
+    "user": {
+      "id": 104,
+      "username": "foodie_life",
+      "profilePic": "https://randomuser.me/api/portraits/women/68.jpg"
+    },
+    "image": "/src/assets/images (1).jpg"
+  },
+  {
+    "id": 5,
+    "user": {
+      "id": 105,
+      "username": "fit_and_strong",
+      "profilePic": "https://randomuser.me/api/portraits/men/77.jpg"
+    },
+    "image": "/src/assets/images (2).jpg"
+  },
+  {
+    "id": 6,
+    "user": {
+      "id": 106,
+      "username": "petlover",
+      "profilePic": "https://randomuser.me/api/portraits/women/12.jpg"
+    },
+    "image": "/src/assets/images.jpg"
+  },
+  {
+    "id": 7,
+    "user": {
+      "id": 107,
+      "username": "nature_freak",
+      "profilePic": "https://randomuser.me/api/portraits/men/90.jpg"
+    },
+    "image": "/src/assets/images (2).jpg"
+  },
+  {
+    "id": 8,
+    "user": {
+      "id": 108,
+      "username": "tech_guy",
+      "profilePic": "https://randomuser.me/api/portraits/men/50.jpg"
+    },
+    "image": "/src/assets/images.jpg"
+  }
+]
+}
